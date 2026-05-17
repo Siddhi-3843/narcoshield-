@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pymongo
+python-jose
+bcrypt==4.0.1
+passlib==1.7.4
+python-dotenv
+transformers
+torch
+httpx
+python-multipart
