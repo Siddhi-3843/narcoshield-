@@ -1,0 +1,21 @@
+# Python
+backend/venv/
+backend/__pycache__/
+backend/routes/__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables - NEVER share this!
+backend/.env
+.env
+
+# Node modules
+frontend/node_modules/
+
+# React build
+frontend/build/
+
+# OS files
+.DS_Store
+Thumbs.db
